@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+
+# build folder
+dist/
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# vscode
+.vscode/
+
+# coverage
+coverage/
+
+# typescript build info
+*.tsbuildinfo
+
+# uploads
+uploads/
+
+# temporary files
+tmp/
+temp/
+
+# cache
+.cache/
+
+# generated files
+*.tgz
